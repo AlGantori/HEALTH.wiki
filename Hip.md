@@ -5,5 +5,5 @@
 ![image](http://i.ytimg.com/vi/IOXP12PUSHE/sddefault.jpg)
 - https://www.youtube.com/watch?v=IOXP12PUSHE
 
-![image](http://i.ytimg.com/vi/CXIf4TR2OKQ/maxdefault.jpg)
+![image](http://i.ytimg.com/vi/CXIf4TR2OKQ/sddefault.jpg)
 - https://www.youtube.com/watch?v=CXIf4TR2OKQ
