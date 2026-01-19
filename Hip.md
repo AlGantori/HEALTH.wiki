@@ -1,3 +1,12 @@
+![image](http://i.ytimg.com/vi/MUk_09ADyBE/sddefault.jpg)
+- https://www.youtube.com/watch?v=MUk_09ADyBE
+
+![image](http://i.ytimg.com/vi/PJMIBPmxzqU/sddefault.jpg)
+- https://www.youtube.com/watch?v=PJMIBPmxzqU
+
+![image](http://i.ytimg.com/vi/__gaDykwZUk /sddefault.jpg)
+- https://www.youtube.com/watch?v=__gaDykwZUk 
+
 
 ![image](http://i.ytimg.com/vi/pBK2RZKFYCg/sddefault.jpg)
 - https://www.youtube.com/watch?v=pBK2RZKFYCg
