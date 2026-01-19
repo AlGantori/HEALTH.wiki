@@ -4,7 +4,7 @@
 ![image](http://i.ytimg.com/vi/PJMIBPmxzqU/sddefault.jpg)
 - https://www.youtube.com/watch?v=PJMIBPmxzqU
 
-![image](http://i.ytimg.com/vi/__gaDykwZUk /sddefault.jpg)
+![image](http://i.ytimg.com/vi/__gaDykwZUk/sddefault.jpg)
 - https://www.youtube.com/watch?v=__gaDykwZUk 
 
 
